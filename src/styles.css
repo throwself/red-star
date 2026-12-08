@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", "Palatino Linotype", Palatino, serif;
+  --font-sans: "Source Sans 3", "Segoe UI", sans-serif;
+  --color-parchment: #f3e5c3;
+  --color-parchment-deep: #e4cf9f;
+  --color-paper: #f8f1e3;
+  --color-ink: #2b1b0e;
+  --color-ink-soft: #5c4028;
+  --color-lake: #cbb892;
+  --color-oxblood: #8b1e1e;
+  --color-gold: #b8860b;
+  --color-navy: #1e3a8a;
+  --color-night: #14100c;
+  --color-line: #9e8260;
+  --radius-card: 0.75rem;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-night);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    line-height: 1.15;
+  }
+}
